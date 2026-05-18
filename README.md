@@ -61,6 +61,10 @@ All data is stored in `localStorage` under `desmos-plus-*` keys.
 | `desmos-plus-panel-open` | Panel open/closed state |
 | `desmos-plus-confirm-load` | Whether confirm dialogs are enabled |
 
+## Important Note
+
+This userscript depends on Desmos' undocumented `window.Calc` API (`getState`, `setState`, `updateSettings`, `observeEvent`). If Desmos introduces breaking changes to how calculator state is structured, previously saved states may become incompatible and fail to load correctly. There is no migration path — if the state format changes, you may need to delete affected saved states and re-create them. Exporting backups regularly is recommended.
+
 ## License
 
 MIT
