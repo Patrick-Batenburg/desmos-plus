@@ -35,10 +35,10 @@ Settings that Desmos doesn't persist across page reloads:
 ## Install
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/) for your browser
-2. Open Tampermonkey dashboard -> Create a new script
-3. Replace the template with the contents of [`desmos-plus.user.js`](desmos-plus.user.js)
-4. Save (Ctrl+S)
-5. Visit [desmos.com/scientific](https://www.desmos.com/scientific)
+2. Install the userscript: [Desmos+ State Manager][install-link]
+3. Visit [desmos.com/scientific](https://www.desmos.com/scientific)
+
+[install-link]: https://github.com/Patrick-Batenburg/desmos-plus/raw/master/desmos-plus.user.js
 
 ## How It Works
 
