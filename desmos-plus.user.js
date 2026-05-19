@@ -3,6 +3,7 @@
 // @namespace    https://www.desmos.com/
 // @version      2.0.0
 // @description  Save, load, and manage named calculator states with persistent settings
+// @author       Patrick van Batenburg
 // @match        https://www.desmos.com/scientific*
 // @run-at       document-idle
 // @grant        none
